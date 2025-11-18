@@ -1,9 +1,9 @@
 
 Integrante | Actividad Realizada
 
-Mónica Gómez (Scrum Master)= Implementó y validó la configuración completa de Docker, logrando que el entorno sea reproducible y funcional para todos los miembros del equipo. Supervisó además la integración con el entorno de ejecución del proyecto.
+Mónica Gómez (Product Owner)= Implementó y validó la configuración completa de Docker, logrando que el entorno sea reproducible y funcional para todos los miembros del equipo. Supervisó además la integración con el entorno de ejecución del proyecto.
 
-Aroa (Product Owner)= Se descartó el modelo LightGBM previamente entrenado, ya que no mostraba mejora en las métricas de precisión. Coordinó la revisión de resultados y la decisión de abandonar esta línea de trabajo.
+Aroa (Scrum Master)= Se descartó el modelo LightGBM previamente entrenado, ya que no mostraba mejora en las métricas de precisión. Coordinó la revisión de resultados y la decisión de abandonar esta línea de trabajo.
 
 Noe (Developer)= Investigó y comenzó a probar la implementación de un doble filtro para el proceso de entrenamiento, buscando mejorar la calidad del dataset y el rendimiento del modelo.
 
