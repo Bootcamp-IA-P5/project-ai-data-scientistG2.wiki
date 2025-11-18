@@ -3,10 +3,10 @@
 
 ### Integrante | Actividad Realizada
 
-* Aroa (Product Owner): Implementó la estructura base de la aplicación en Streamlit, preparando la interfaz inicial para visualización de resultados. Además, se encuentra entrenando un modelo de clasificación utilizando LightGBM.
+* Aroa (Scrum Master): Implementó la estructura base de la aplicación en Streamlit, preparando la interfaz inicial para visualización de resultados. Además, se encuentra entrenando un modelo de clasificación utilizando LightGBM.
 * María (Developer): Entrenando un modelo XGBoost y analizando métricas iniciales.
 * Noe (Developer): Entrenando también el modelo XGBoost de manera colaborativa con María, discutiendo estrategias para mejorar hiperparámetros y rendimiento.
-* Mónica Gómez (Scrum Master): Investigando la viabilidad y aplicabilidad de un modelo MLP (Multi-Layer Perceptron) para el dataset del proyecto, evaluando si la arquitectura es adecuada para el problema de clasificación.
+* Mónica Gómez (Product Owner): Investigando la viabilidad y aplicabilidad de un modelo MLP (Multi-Layer Perceptron) para el dataset del proyecto, evaluando si la arquitectura es adecuada para el problema de clasificación.
 
 </div></div>
 <hr data-start="1081" data-end="1084">
