@@ -3,9 +3,9 @@ Integrante | Actividad Realizada
 
 María (Developer) = Subió nuevos cambios relacionados con el procesamiento y entrenamiento de imágenes, ajustando el pipeline visual y mejorando la estructura de los datos.
 
-Aroa (Product Owner) = Investigó la implementación y uso de APIs para integrar el modelo de clasificación dentro del flujo de la aplicación, evaluando diferentes opciones y posibles endpoints.
+Aroa (Scrum Master) = Investigó la implementación y uso de APIs para integrar el modelo de clasificación dentro del flujo de la aplicación, evaluando diferentes opciones y posibles endpoints.
 
-Mónica Gómez (Scrum Master) = Realizó actualizaciones en el modelo y en la aplicación Streamlit, asegurando la correcta visualización de resultados y la compatibilidad con los nuevos módulos del proyecto.
+Mónica Gómez (Product Owner) = Realizó actualizaciones en el modelo y en la aplicación Streamlit, asegurando la correcta visualización de resultados y la compatibilidad con los nuevos módulos del proyecto.
 
 Noe (Developer) = Continuó la investigación sobre el sistema de doble filtrado para el entrenamiento de datos, analizando si esta técnica puede mejorar las métricas globales del modelo.
 
